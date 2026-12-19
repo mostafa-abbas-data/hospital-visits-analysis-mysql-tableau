@@ -93,9 +93,8 @@ Q1–Q6 work on one table with `GROUP BY`. Q7 and Q8 add a `JOIN` so the numbers
 - 10 visits have no admission date.
 - Months 9–11 show around 550–600 visits against roughly 1,100–1,250 in the other months. Because 2024 only has December, part of that dip is the shape of the dataset rather than a real seasonal pattern; it needs a per-year check before being read as seasonality.
 
-**Visit type and severity**
+**Visit type**
 - Walk-In 4,802, Elective 4,775, Emergency 2,423.
-- About 9.8% of visits are `CRITICAL`; the rest split across `HIGH`, `MEDIUM` and `LOW`.
 
 ## Excel Layer
 
